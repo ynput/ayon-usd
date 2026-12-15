@@ -234,7 +234,7 @@ class LakeFSDistributionSettings(BaseSettingsModel):
             "Allows an admin to define a specific Resolver Zip"
             " for a specific Application"
         ),
-        default=[
+        default_factory=lambda: [
             AppPlatformPathModel(
                 name="maya/2024",
                 platform="linux",
