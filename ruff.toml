@@ -78,8 +78,6 @@ unfixable = []
 dummy-variable-rgx = "^(_+|(_+[a-zA-Z0-9_]*[a-zA-Z0-9]+?))$"
 
 [lint.per-file-ignores]
-# AYON server addon class must live in the package `__init__.py`
-"server/__init__.py" = ["non-empty-init-module"]
 "server/settings/*.py" = [
     # Settings model docstrings are shown in the settings UI
     "undocumented-public-class",
